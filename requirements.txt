@@ -1,0 +1,6 @@
+# DirUnify runs on the Python 3.11+ standard library with zero required packages.
+# All entries below are optional enhancements:
+
+tkinterdnd2
+send2trash
+pyobjc-framework-Cocoa; sys_platform == "darwin"
